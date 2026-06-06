@@ -1,0 +1,101 @@
+body {
+    font-family: "happy monkey", sans-serif;
+}
+
+.hero {
+    text-align: center;
+    /* background-color: rgb(107, 204, 236); */
+    background: linear-gradient(lightskyblue, rgb(238, 170, 247));
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#img {
+    width: 150px;
+    border-radius: 80px;
+    border: 4px rgb(165, 69, 141) dotted;
+    margin-bottom: 7px;
+}
+
+.shadow {
+    text-shadow: 0px 0px 1px black;
+}
+
+.bday-age {
+    background: rgb(241, 137, 210);
+    padding: 5px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.bday-date {
+    background: rgb(248, 141, 216);
+    width: fit-content;
+    margin: auto;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.gift1 {
+    width: 400px;
+    border: 5px white solid;
+    border-radius: 5px;
+    background-image: url("amitabh.png");
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.gift-info {
+    font-size: 24px;
+    margin-top: 50px;
+    margin-bottom: -10px;
+}
+
+.gift-hint {
+    font-size: 12px;
+}
+.gift-section {
+    margin-top: 5px;
+}
+
+.gift1:hover {
+    background-image: url("https://indianmemetemplates.com/wp-content/uploads/amitabh-bachchan-oh-shitt-1024x741.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.giftinfo2 {
+    margin-top: 40px;
+}   
+
+.gift2 {
+    background-image: url("amitabh.png");
+    margin-top: 10px;
+    background-position: center;
+    background-size: cover;
+    height: 400px;
+    width: 400px;
+    border: 5px white solid;
+    border-radius: 5px;
+
+}
+
+.gift2:hover {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-tVFWraKmpZZEHKVCe4TIxTQa8ov8Yi24w&s");
+    background-position: center;
+    background-size: cover;
+}
+
+.footer {
+    margin-top: 60px;
+    font-size: 18px;
+    width: 350px;
+}
+
